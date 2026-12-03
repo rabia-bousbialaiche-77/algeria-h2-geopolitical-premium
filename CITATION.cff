@@ -8,8 +8,11 @@ identifiers:
     value: 10.5281/zenodo.24182547
     description: Concept DOI (all versions)
   - type: doi
+    value: 10.5281/zenodo.24792163
+    description: Version v2.1.1
+  - type: doi
     value: 10.5281/zenodo.24244835
-    description: Version v2.1.0
+    description: Version v2.1.0 (model version used in the revised article)
   - type: doi
     value: 10.5281/zenodo.24210196
     description: Version v2.0.0 (previous version)

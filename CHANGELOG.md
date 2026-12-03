@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.1 (2026-12-03) - corrected Supplementary Material
+
+Documentation release. The model code, parameter files, data and outputs are those of 2.1.0 (outputs/*/run_log.json therefore still record model version 2.1.0); all results are unchanged.
+
+* **Table S9 corrected.** In 2.1.0 two columns of the variants table had the same label (`p95`), so selecting the Algerian panel also picked up the Chilean gap, and the competitor panel showed the Algerian premium as Chile's 95th percentile. Table S9 is rebuilt as one table with Panel A (Algerian results) and Panel B (competitive position).
+* **Single rounding.** Numbers that also appear in the article are read from `results_full.json` at full precision and rounded once. 2.1.0 rounded the 3-decimal CSV values a second time, so several values differed from the article in the second decimal (e.g. Egypt S3 cost 12.49 instead of 12.50; S3 premium 17.4% instead of 17.3% of the baseline cost; Oman S3 cost 9.38 instead of 9.37).
+* **Word and PDF versions.** `docs/Supplementary_Material.docx` and `docs/Supplementary_Material.pdf` are now typeset (landscape pages for wide tables, table notes, contents table linking each section to the article) by `scripts/render_supplementary.js` from the content written by `scripts/make_supplementary.py`; `docs/Supplementary_Material.md` is written from the same content.
+* Table S1 gives a plain name and a source for every parameter; Section S7 explains the 2030 electrolyser distribution; the reference list matches the article.
+
 ## 2.1.0 (2026-11-15) - revision after review
 
 Model

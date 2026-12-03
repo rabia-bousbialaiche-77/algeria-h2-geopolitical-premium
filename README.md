@@ -8,7 +8,7 @@ Replication code, data and Supplementary Material for:
 
 Version 2.0.0 replaces the econometric design of v1.0.0 with a calibrated scenario framework. The model is a deterministic, route-explicit delivered-cost model for hydrogen supplied to the EU from Algeria (pipeline and ammonia) and from Morocco, Egypt, Oman, Australia and Chile (ammonia). It prices two shock channels, project financing (C1) and war-risk insurance with rerouting (C2), propagates parameter uncertainty with a 10,000-draw Monte Carlo simulation (seed 20251113, common random numbers), and tests the ex-ante scenarios against the observed 2026 Strait of Hormuz closure.
 
-**Version 2.1.0** (revision after review) corrects two accounting conventions and adds bounding variants; see `CHANGELOG.md`. Headline results: Algerian pipeline hydrogen costs 6.34 USD/kg in the baseline (5th-95th percentile 5.18-7.62); a full blockade (S3) adds 1.09 USD/kg (0.83-1.41), and the conditions observed in 2026 (H26) add 0.09 USD/kg.
+**Version 2.1.1** corrects the Supplementary Material (Table S9 and rounding) and adds Word and PDF versions of it; the model and its results are those of **version 2.1.0** (revision after review), which corrected two accounting conventions and added bounding variants. See `CHANGELOG.md`. Headline results: Algerian pipeline hydrogen costs 6.34 USD/kg in the baseline (5th-95th percentile 5.18-7.62); a full blockade (S3) adds 1.09 USD/kg (0.83-1.41), and the conditions observed in 2026 (H26) add 0.09 USD/kg.
 
 ## Quick start
 
@@ -35,9 +35,10 @@ src/h2risk/sensitivity.py     Sobol indices (SALib)
 src/run_model.py              writes every table and figure of the article and the Supplementary Material
 scripts/fetch_gsa.py          Global Solar Atlas PVOUT at the sites (provenance)
 scripts/route_distances.py    sea distances with searoute (provenance)
-scripts/make_supplementary.py writes docs/Supplementary_Material.md from the outputs
+scripts/make_supplementary.py writes docs/Supplementary_Material.md and build/supplementary_content.json from the outputs
+scripts/render_supplementary.js typesets the Word version (Node.js, npm package docx); PDF via LibreOffice
 tests/                        unit tests of the cost model and the simulation
-docs/Supplementary_Material.docx (and .md), docs/REFERENCES.md, docs/figures/
+docs/Supplementary_Material.pdf (.docx, .md), docs/REFERENCES.md, docs/figures/
 CHANGELOG.md                  changes between versions
 extensions/                   v1.0.0 econometric code (DCC-MIDAS-X, TVP-VAR, mediation); not used in v2
 ```
